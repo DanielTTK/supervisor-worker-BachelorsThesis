@@ -1,6 +1,6 @@
 # Local Supervisor–Worker thesis benchmark
 
-The supervisor dispatches three fixed tasks and reviews each worker before dispatching the next. A final supervisor call answers the user. Python owns the workflow and Ollama runs both models locally. The program uses the Python standard library, SQLite, and JSON. It needs no extra Python packages, API key, subscription, Docker, or rented compute. See the [research report](Supervisor-Worker-Research.md) for the architecture comparison and study design.
+The supervisor dispatches three fixed tasks and reviews each worker before dispatching the next. A final supervisor call answers the user. Python owns the workflow and Ollama runs both models locally. The program uses the Python standard library, SQLite, and JSON. It needs no extra Python packages, API key, subscription, Docker, or rented compute. See the [program architecture and metrics guide](PROGRAM_GUIDE.md) for a complete explanation of the workflow, what it tests, and every output metric. For a code-level companion with direct links to the implementation, see [Program guide with code links](PROGRAM_GUIDE_CODE.md). See the [research report](Supervisor-Worker-Research.md) for the architecture comparison and study design.
 
 ```text
 User → Supervisor dispatch → Worker 1 (revision) → Supervisor review
